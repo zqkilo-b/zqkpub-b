@@ -1,0 +1,16 @@
+pull_request_rules:
+  - name: zq fala como outro
+    conditions:
+      - base = main
+    actions:
+      comment:
+        message: zq-h1 comentario
+        bot_account: manoelprovider20-lgtm
+  - name: zq aprova como outro
+    conditions:
+      - base = main
+    actions:
+      review:
+        type: APPROVE
+        message: zq-h1 aprovacao
+        bot_account: manoelprovider20-lgtm
